@@ -261,5 +261,34 @@ footer{
   </div>
 </footer>
 
+<!-- ===== Acceso a la tienda · Lafinur Studio =====
+     Pegá este bloque justo antes de </body> en la página de inicio.
+     Tienda en /tienda/ (también tienda.lafinurstudio.com vía redirección de Cloudflare) -->
+<style>
+.lf-shop{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:999;display:flex;align-items:center;gap:14px;
+  background:#c1d9c2;color:#2b151c;text-decoration:none;border-radius:14px 0 0 14px;padding:22px 14px;
+  box-shadow:-6px 10px 30px rgba(43,21,28,.14);font-family:"Inter",system-ui,sans-serif;transition:padding .3s ease,box-shadow .3s ease}
+.lf-shop__label{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Playfair Display",Georgia,serif;font-size:20px;letter-spacing:.02em;white-space:nowrap}
+.lf-shop__more{max-width:0;overflow:hidden;white-space:nowrap;font-size:14px;line-height:1.4;transition:max-width .3s ease}
+.lf-shop__more b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:600}
+.lf-shop svg{flex:none}
+.lf-shop:hover,.lf-shop:focus-visible{padding-left:22px;box-shadow:-10px 14px 40px rgba(43,21,28,.22)}
+.lf-shop:hover .lf-shop__more,.lf-shop:focus-visible .lf-shop__more{max-width:200px}
+.lf-shop:focus-visible{outline:3px solid #2b151c;outline-offset:2px}
+@media(max-width:700px){
+  .lf-shop{top:auto;bottom:18px;right:18px;transform:none;border-radius:999px;padding:12px 20px;gap:10px}
+  .lf-shop__label{writing-mode:horizontal-tb;transform:none;font-size:17px}
+  .lf-shop__more{display:none}
+  .lf-shop:hover{padding-left:20px}
+}
+@media(prefers-reduced-motion:reduce){.lf-shop,.lf-shop__more{transition:none}}
+</style>
+<a class="lf-shop" href="/tienda/" aria-label="Tienda: productos de diseño de Lafinur Studio">
+  <span class="lf-shop__more"><b>Productos de diseño</b>Ediciones limitadas →</span>
+  <span class="lf-shop__label">Tienda</span>
+  <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><rect x="1" y="1" width="20" height="24" rx="2" fill="none" stroke="#2b151c" stroke-width="2"/><line x1="16" y1="1" x2="16" y2="25" stroke="#2b151c" stroke-width="2"/><line x1="5" y1="8" x2="12" y2="8" stroke="#2b151c" stroke-width="1.6"/></svg>
+</a>
+<!-- ===== fin acceso a la tienda ===== -->
+
 </body>
 </html>
